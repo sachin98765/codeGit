@@ -12,7 +12,7 @@ export default function Home() {
      
     <Card className="max-w-sm justify-center align-middle">
       <CardHeader>
-        <CardTitle>Project Overview</CardTitle>
+        <CardTitle>Project Overview...............</CardTitle>
         <CardDescription>
           Track progress and recent activity for your Next.js app.
         </CardDescription>
